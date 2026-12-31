@@ -1,4 +1,4 @@
-# Distributed Telemetry Collector
+# Telemetry Collector
 
 A Go collector for OpenTelemetry logs, built to study concurrency, backpressure,
 and failure handling. It uses a custom write-ahead log (WAL) for crash recovery
